@@ -48,3 +48,4 @@ next-env.d.ts
 # ai agent configs
 .claude/
 .orchids/
+
